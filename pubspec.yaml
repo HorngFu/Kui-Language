@@ -46,6 +46,8 @@ dependencies:
 
 
 
+  http: any
+  scrollable_positioned_list: any
 dev_dependencies:
   flutter_launcher_icons: ^0.14.4
 

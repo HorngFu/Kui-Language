@@ -10,8 +10,13 @@ import 'controller/splash_screenVM.dart';
 
 
 
-class OnboardScreen extends StatelessWidget {
+class OnboardScreen extends StatefulWidget {
 
+  @override
+  State<OnboardScreen> createState() => _OnboardScreenState();
+}
+
+class _OnboardScreenState extends State<OnboardScreen> {
   SplashScreenVM splashServices = Get.put(SplashScreenVM());
 
   @override
@@ -23,22 +28,23 @@ class OnboardScreen extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Container(
-            height: 148,
+            // height: 148,
             alignment: Alignment.bottomCenter,
-            decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(36),
-                color: StyleColor.darkBlue
-            ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Padding(
-                  padding: const EdgeInsets.all(8.0),
-                  child: Text(tr('title'),style: StyleText.logo,),
-                ),
-              ],
-            ),
+            // decoration: BoxDecoration(
+            //     borderRadius: BorderRadius.circular(36),
+            //     color: StyleColor.darkBlue
+            // ),
           ),
+          //   child: Row(
+          //     mainAxisAlignment: MainAxisAlignment.center,
+          //     children: [
+          //       // Padding(
+          //       //   padding: const EdgeInsets.all(8.0),
+          //       //   child: Text(tr('title'),style: StyleText.logo,),
+          //       // ),
+          //     ],
+          //   ),
+          // ),
           Image.asset('assets/icon/logo.png', height: 200),
           if(splashServices.checkLang.value)
             Column(

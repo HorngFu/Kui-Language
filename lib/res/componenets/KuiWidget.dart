@@ -2,10 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../data/models/word item.dart';
 import '../../view/homePage/controller/home_view_model.dart';
-import '../../web_admin/controller/AddItemViewModel.dart';
 import '../../web_admin/controller/adminVM.dart';
 import '../style/text_style.dart';
-import 'note_text.dart';
 
 class KuiWidget extends StatelessWidget {
   final ItemModel model;

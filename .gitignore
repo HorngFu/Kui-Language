@@ -11,6 +11,9 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+google-services.json
+GoogleService-Info.plist
+API keys, keystore files
 
 # IntelliJ related
 *.iml

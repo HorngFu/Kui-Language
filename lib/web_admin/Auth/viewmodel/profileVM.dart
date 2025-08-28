@@ -46,6 +46,7 @@ class ProfileVM extends GetxController {
     final user = await _auth.currentUser;
      name.value = user?.displayName??'';
      email.value = user?.email??'';
+     return null;
   }
 
   void logout(BuildContext context) async {

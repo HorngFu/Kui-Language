@@ -1,6 +1,4 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 import '../../res/componenets/btn_login.dart';
 import '../../res/componenets/tf_password.dart';

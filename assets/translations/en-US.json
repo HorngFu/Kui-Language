@@ -2,7 +2,7 @@
   "kh": "Khmer",
   "en": "English",
   "kouy": "KUI",
-  "title": "Kui Languagei",
+  "title": "Kui Language",
   "save": "Word Saved",
   "search": "Search",
   "continue": "Continue",
@@ -11,5 +11,7 @@
   "wordlist": "Word Lists",
   "glossary": "Dictionary",
   "mark": "Mark",
-  "about": "About"
+  "about": "About",
+  "about_project": "About the App",
+  "app_description": "Kui Language application is dedicated to preserving and promoting the Kui indigenous language of Cambodia by providing an accessible platform to learn and experience Kui words through Khmer and English translations, authentic audio pronunciations, and video demonstrations. Designed for learners of all ages, the app not only supports language education but also plays an important role in safeguarding the cultural heritage of the Kui community for future generations."
 }
